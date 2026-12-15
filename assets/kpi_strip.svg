@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="100%" role="img" aria-label="Key Metrics Summary">
+  <defs>
+    <style>
+      .card { fill: #0f172a; stroke: #1e293b; stroke-width: 1.5; }
+      .label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #94a3b8;
+        letter-spacing: 0.4px;
+      }
+      .val {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 23px;
+        font-weight: 700;
+        fill: #f8fafc;
+      }
+      .sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        fill: #64748b;
+      }
+      .bar-fill {
+        transform-origin: left center;
+        animation: grow 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        transform: scaleX(0);
+      }
+      .d1 { animation-delay: 0.1s; }
+      .d2 { animation-delay: 0.25s; }
+      .d3 { animation-delay: 0.4s; }
+      .d4 { animation-delay: 0.55s; }
+      @keyframes grow {
+        to { transform: scaleX(1); }
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 4)">
+    <rect class="card" width="213" height="98" rx="10"/>
+    <text x="16" y="26" class="label">CLEANED ORDERS</text>
+    <text x="16" y="58" class="val">128,017</text>
+    <text x="16" y="76" class="sub">107,649 valid revenue orders</text>
+    <rect x="16" y="85" width="181" height="4" rx="2" fill="#1e293b"/>
+    <rect class="bar-fill d1" x="16" y="85" width="152" height="4" rx="2" fill="#38bdf8"/>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(229, 4)">
+    <rect class="card" width="213" height="98" rx="10"/>
+    <text x="16" y="26" class="label">TOTAL NET REVENUE</text>
+    <text x="16" y="58" class="val">INR 69.91M</text>
+    <text x="16" y="76" class="sub">Mar 31 – Jun 29, 2022</text>
+    <rect x="16" y="85" width="181" height="4" rx="2" fill="#1e293b"/>
+    <rect class="bar-fill d2" x="16" y="85" width="165" height="4" rx="2" fill="#34d399"/>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(458, 4)">
+    <rect class="card" width="213" height="98" rx="10"/>
+    <text x="16" y="26" class="label">AVG ORDER VALUE</text>
+    <text x="16" y="58" class="val">INR 649.45</text>
+    <text x="16" y="76" class="sub">T-shirts &amp; Shirts = 77% share</text>
+    <rect x="16" y="85" width="181" height="4" rx="2" fill="#1e293b"/>
+    <rect class="bar-fill d3" x="16" y="85" width="140" height="4" rx="2" fill="#a78bfa"/>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(687, 4)">
+    <rect class="card" width="213" height="98" rx="10"/>
+    <text x="16" y="26" class="label">TOP 10 CITIES SHARE</text>
+    <text x="16" y="58" class="val">43.4%</text>
+    <text x="16" y="76" class="sub">Led by Bengaluru (10.6%)</text>
+    <rect x="16" y="85" width="181" height="4" rx="2" fill="#1e293b"/>
+    <rect class="bar-fill d4" x="16" y="85" width="115" height="4" rx="2" fill="#fb923c"/>
+  </g>
+</svg>
